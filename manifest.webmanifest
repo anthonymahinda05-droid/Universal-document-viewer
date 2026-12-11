@@ -1,0 +1,8 @@
+{
+ "id":"./","name":"Universal Document Viewer","short_name":"File Viewer",
+ "description":"A private, offline-friendly viewer for common documents.",
+ "start_url":"./","scope":"./","display":"standalone","orientation":"any",
+ "background_color":"#f3f5f9","theme_color":"#111827","categories":["productivity","utilities"],
+ "icons":[{"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png"}],
+ "file_handlers":[{"action":"./","accept":{"application/pdf":[".pdf"],"image/*":[".png",".jpg",".jpeg",".webp"],"text/plain":[".txt",".csv"],"application/vnd.openxmlformats-officedocument.wordprocessingml.document":[".docx"],"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet":[".xlsx"],"application/vnd.openxmlformats-officedocument.presentationml.presentation":[".pptx"]}}]
+}
